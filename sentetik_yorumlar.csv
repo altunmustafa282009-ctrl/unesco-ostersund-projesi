@@ -1,0 +1,21 @@
+﻿restaurant_name,review_date,rating,review_text,data_status
+Fictional Restaurant 1,2026-11-01,3,The soup was warm and the service was friendly.,SYNTHETIC_TEST
+Fictional Restaurant 1,2026-11-02,4,We enjoyed a quiet lunch near the town centre.,SYNTHETIC_TEST
+Fictional Restaurant 1,2026-11-03,5,The meal was pleasant but the wait was long.,SYNTHETIC_TEST
+Fictional Restaurant 1,2026-11-04,3,The staff explained the menu clearly.,SYNTHETIC_TEST
+Fictional Restaurant 1,2026-11-05,4,The dessert was fresh and tasty.,SYNTHETIC_TEST
+Fictional Restaurant 2,2026-11-06,5,The soup was warm and the service was friendly.,SYNTHETIC_TEST
+Fictional Restaurant 2,2026-11-07,3,We enjoyed a quiet lunch near the town centre.,SYNTHETIC_TEST
+Fictional Restaurant 2,2026-11-08,4,The meal was pleasant but the wait was long.,SYNTHETIC_TEST
+Fictional Restaurant 2,2026-11-09,5,The staff explained the menu clearly.,SYNTHETIC_TEST
+Fictional Restaurant 2,2026-11-10,3,The dessert was fresh and tasty.,SYNTHETIC_TEST
+Fictional Restaurant 3,2026-11-11,4,The soup was warm and the service was friendly.,SYNTHETIC_TEST
+Fictional Restaurant 3,2026-11-12,5,We enjoyed a quiet lunch near the town centre.,SYNTHETIC_TEST
+Fictional Restaurant 3,2026-11-13,3,The meal was pleasant but the wait was long.,SYNTHETIC_TEST
+Fictional Restaurant 3,2026-11-14,4,The staff explained the menu clearly.,SYNTHETIC_TEST
+Fictional Restaurant 3,2026-11-15,5,The dessert was fresh and tasty.,SYNTHETIC_TEST
+Fictional Restaurant 4,2026-11-16,3,The soup was warm and the service was friendly.,SYNTHETIC_TEST
+Fictional Restaurant 4,2026-11-17,4,We enjoyed a quiet lunch near the town centre.,SYNTHETIC_TEST
+Fictional Restaurant 4,2026-11-18,5,The meal was pleasant but the wait was long.,SYNTHETIC_TEST
+Fictional Restaurant 4,2026-11-19,3,The staff explained the menu clearly.,SYNTHETIC_TEST
+Fictional Restaurant 4,2026-11-20,4,The dessert was fresh and tasty.,SYNTHETIC_TEST
